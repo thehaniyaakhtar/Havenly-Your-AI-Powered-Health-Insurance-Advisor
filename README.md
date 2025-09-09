@@ -51,13 +51,6 @@ All files are optimized as CSVs for efficient performance.
 
 ---
 
-## ⚙️ Configuration & Setup
-
-### File Structure
-6. **Deployment**: Hosted on Streamlit Cloud with optimized memory and no caching issues.
-
----
-
 ## 📁 Project Structure
 
 ```
