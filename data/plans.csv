@@ -1,0 +1,401 @@
+plan_id,name,insurer,state,metal,plan_type,premium_age_21,tobacco_factor,deductible,out_of_pocket_max,hsa_eligible,child_only,referral_required,covers_primary_care,covers_specialist,covers_emergency,covers_generic_drugs,covers_mental_health,covers_maternity,covers_physical_therapy,covers_adult_dental,covers_adult_vision
+SAMPLE-0001,Fernway Mutual Bronze HMO,Fernway Mutual,CA,Bronze,HMO,246.16,1.2,7500,8750,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0002,Fernway Mutual Bronze PPO,Fernway Mutual,CA,Bronze,PPO,305.8,1.5,8850,8550,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0003,Fernway Mutual Silver EPO,Fernway Mutual,CA,Silver,EPO,344.28,1.5,5150,9000,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0004,Fernway Mutual Silver HMO,Fernway Mutual,CA,Silver,HMO,342.7,1.2,3850,8950,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0005,Fernway Mutual Gold EPO,Fernway Mutual,CA,Gold,EPO,425.89,1.5,1050,7200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0006,Fernway Mutual Gold PPO,Fernway Mutual,CA,Gold,PPO,486.74,1.0,2100,7100,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0007,Fernway Mutual Platinum HMO,Fernway Mutual,CA,Platinum,HMO,508.2,1.2,400,3250,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0008,Fernway Mutual Platinum PPO,Fernway Mutual,CA,Platinum,PPO,624.05,1.5,0,4050,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0009,Marlow Health Bronze EPO,Marlow Health,CA,Bronze,EPO,290.74,1.0,6850,8800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0010,Marlow Health Bronze PPO,Marlow Health,CA,Bronze,PPO,331.59,1.0,8050,9350,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0011,Marlow Health Silver HMO,Marlow Health,CA,Silver,HMO,389.47,1.1,4150,8450,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0012,Marlow Health Silver EPO,Marlow Health,CA,Silver,EPO,414.22,1.5,4200,8450,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0013,Marlow Health Gold EPO,Marlow Health,CA,Gold,EPO,466.41,1.1,1900,6800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0014,Marlow Health Gold HMO,Marlow Health,CA,Gold,HMO,445.66,1.0,1750,7200,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0015,Marlow Health Platinum EPO,Marlow Health,CA,Platinum,EPO,602.67,1.0,100,3100,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0016,Marlow Health Platinum PPO,Marlow Health,CA,Platinum,PPO,653.39,1.1,50,3150,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0017,Juniper Care Bronze EPO,Juniper Care,CA,Bronze,EPO,289.32,1.1,8400,9600,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0018,Juniper Care Bronze PPO,Juniper Care,CA,Bronze,PPO,352.8,1.1,8400,8750,True,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0019,Juniper Care Silver EPO,Juniper Care,CA,Silver,EPO,378.1,1.0,5150,8450,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0020,Juniper Care Silver PPO,Juniper Care,CA,Silver,PPO,431.03,1.2,3700,9000,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0021,Juniper Care Gold PPO,Juniper Care,CA,Gold,PPO,535.48,1.2,900,6450,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0022,Juniper Care Gold HMO,Juniper Care,CA,Gold,HMO,445.51,1.2,1400,6900,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0023,Juniper Care Platinum PPO,Juniper Care,CA,Platinum,PPO,690.84,1.5,100,3450,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0024,Juniper Care Platinum HMO,Juniper Care,CA,Platinum,HMO,543.95,1.2,200,4100,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0025,Alder Health Bronze PPO,Alder Health,CA,Bronze,PPO,330.17,1.2,6850,8900,True,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0026,Alder Health Bronze HMO,Alder Health,CA,Bronze,HMO,268.98,1.2,8450,9500,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0027,Alder Health Silver EPO,Alder Health,CA,Silver,EPO,403.21,1.0,4250,9100,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0028,Alder Health Silver PPO,Alder Health,CA,Silver,PPO,429.96,1.2,4200,8750,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0029,Alder Health Gold PPO,Alder Health,CA,Gold,PPO,497.97,1.1,1400,8500,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0030,Alder Health Gold EPO,Alder Health,CA,Gold,EPO,444.42,1.5,1100,8300,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0031,Alder Health Platinum EPO,Alder Health,CA,Platinum,EPO,586.73,1.1,400,2650,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0032,Alder Health Platinum HMO,Alder Health,CA,Platinum,HMO,519.2,1.5,100,2550,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0033,Tidewell Bronze PPO,Tidewell,CA,Bronze,PPO,332.71,1.1,7300,9850,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0034,Tidewell Bronze HMO,Tidewell,CA,Bronze,HMO,273.26,1.5,6950,8800,True,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0035,Tidewell Silver HMO,Tidewell,CA,Silver,HMO,339.7,1.2,5650,9050,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0036,Tidewell Silver EPO,Tidewell,CA,Silver,EPO,370.77,1.5,4250,8000,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0037,Tidewell Gold HMO,Tidewell,CA,Gold,HMO,417.99,1.1,800,7550,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0038,Tidewell Gold EPO,Tidewell,CA,Gold,EPO,470.79,1.2,800,8500,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0039,Tidewell Platinum EPO,Tidewell,CA,Platinum,EPO,565.92,1.5,400,2500,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0040,Tidewell Platinum HMO,Tidewell,CA,Platinum,HMO,544.93,1.1,100,3150,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0041,Marlow Health Bronze HMO,Marlow Health,FL,Bronze,HMO,263.28,1.5,9150,9500,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0042,Marlow Health Bronze EPO,Marlow Health,FL,Bronze,EPO,302.73,1.0,8700,8900,True,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0043,Marlow Health Silver HMO,Marlow Health,FL,Silver,HMO,370.52,1.1,3750,8650,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0044,Marlow Health Silver PPO,Marlow Health,FL,Silver,PPO,449.28,1.0,4750,8850,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0045,Marlow Health Gold EPO,Marlow Health,FL,Gold,EPO,444.1,1.1,1550,6100,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0046,Marlow Health Gold PPO,Marlow Health,FL,Gold,PPO,564.15,1.2,1600,8450,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0047,Marlow Health Platinum PPO,Marlow Health,FL,Platinum,PPO,636.61,1.0,400,2700,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0048,Marlow Health Platinum HMO,Marlow Health,FL,Platinum,HMO,568.09,1.0,400,4300,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0049,Juniper Care Bronze EPO,Juniper Care,FL,Bronze,EPO,263.21,1.2,7350,9200,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0050,Juniper Care Bronze PPO,Juniper Care,FL,Bronze,PPO,295.55,1.0,7200,8550,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0051,Juniper Care Silver PPO,Juniper Care,FL,Silver,PPO,410.24,1.2,4300,8450,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0052,Juniper Care Silver HMO,Juniper Care,FL,Silver,HMO,338.82,1.1,5150,9250,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0053,Juniper Care Gold HMO,Juniper Care,FL,Gold,HMO,398.07,1.2,1550,7350,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0054,Juniper Care Gold EPO,Juniper Care,FL,Gold,EPO,398.61,1.2,1750,7300,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0055,Juniper Care Platinum PPO,Juniper Care,FL,Platinum,PPO,637.27,1.2,0,3500,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0056,Juniper Care Platinum EPO,Juniper Care,FL,Platinum,EPO,536.3,1.5,200,3650,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0057,Cedarline Bronze EPO,Cedarline,FL,Bronze,EPO,272.39,1.5,7900,9350,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0058,Cedarline Bronze PPO,Cedarline,FL,Bronze,PPO,292.54,1.2,7900,9500,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0059,Cedarline Silver PPO,Cedarline,FL,Silver,PPO,420.0,1.5,3750,8950,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0060,Cedarline Silver EPO,Cedarline,FL,Silver,EPO,358.95,1.0,4000,8850,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0061,Cedarline Gold EPO,Cedarline,FL,Gold,EPO,435.08,1.5,1500,6800,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0062,Cedarline Gold PPO,Cedarline,FL,Gold,PPO,532.88,1.2,1400,7900,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0063,Cedarline Platinum HMO,Cedarline,FL,Platinum,HMO,536.11,1.2,200,2750,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0064,Cedarline Platinum PPO,Cedarline,FL,Platinum,PPO,651.23,1.1,100,4200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0065,Tidewell Bronze PPO,Tidewell,FL,Bronze,PPO,315.57,1.2,8450,9650,True,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0066,Tidewell Bronze HMO,Tidewell,FL,Bronze,HMO,251.87,1.2,8950,9500,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0067,Tidewell Silver EPO,Tidewell,FL,Silver,EPO,354.74,1.2,5950,7800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0068,Tidewell Silver HMO,Tidewell,FL,Silver,HMO,333.82,1.2,5650,7800,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0069,Tidewell Gold HMO,Tidewell,FL,Gold,HMO,414.99,1.5,2050,6050,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0070,Tidewell Gold PPO,Tidewell,FL,Gold,PPO,470.16,1.5,1100,6700,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0071,Tidewell Platinum HMO,Tidewell,FL,Platinum,HMO,509.93,1.5,300,4100,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0072,Tidewell Platinum EPO,Tidewell,FL,Platinum,EPO,556.69,1.5,250,3950,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0073,Harborleaf Bronze PPO,Harborleaf,FL,Bronze,PPO,305.96,1.0,6750,9450,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0074,Harborleaf Bronze HMO,Harborleaf,FL,Bronze,HMO,250.18,1.0,6600,8800,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0075,Harborleaf Silver PPO,Harborleaf,FL,Silver,PPO,405.83,1.2,5450,8200,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0076,Harborleaf Silver EPO,Harborleaf,FL,Silver,EPO,372.71,1.2,4850,8250,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0077,Harborleaf Gold HMO,Harborleaf,FL,Gold,HMO,406.57,1.2,1400,7300,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0078,Harborleaf Gold EPO,Harborleaf,FL,Gold,EPO,433.49,1.5,1150,6200,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0079,Harborleaf Platinum EPO,Harborleaf,FL,Platinum,EPO,554.19,1.0,200,4150,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0080,Harborleaf Platinum HMO,Harborleaf,FL,Platinum,HMO,513.98,1.0,100,3300,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0081,Alder Health Bronze PPO,Alder Health,GA,Bronze,PPO,281.37,1.2,8150,9200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0082,Alder Health Bronze EPO,Alder Health,GA,Bronze,EPO,262.33,1.1,8750,9200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0083,Alder Health Silver PPO,Alder Health,GA,Silver,PPO,389.79,1.1,3600,7900,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0084,Alder Health Silver HMO,Alder Health,GA,Silver,HMO,320.67,1.2,4300,8550,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0085,Alder Health Gold HMO,Alder Health,GA,Gold,HMO,381.67,1.1,1300,7800,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0086,Alder Health Gold PPO,Alder Health,GA,Gold,PPO,469.19,1.0,900,8550,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0087,Alder Health Platinum PPO,Alder Health,GA,Platinum,PPO,588.83,1.1,450,3750,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0088,Alder Health Platinum HMO,Alder Health,GA,Platinum,HMO,518.35,1.1,50,3900,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0089,Bluewren Bronze HMO,Bluewren,GA,Bronze,HMO,261.62,1.2,7700,9650,True,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0090,Bluewren Bronze PPO,Bluewren,GA,Bronze,PPO,312.88,1.1,7300,8750,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0091,Bluewren Silver EPO,Bluewren,GA,Silver,EPO,380.4,1.0,5300,8550,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0092,Bluewren Silver HMO,Bluewren,GA,Silver,HMO,356.11,1.5,5050,8650,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0093,Bluewren Gold EPO,Bluewren,GA,Gold,EPO,468.01,1.5,1250,8400,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0094,Bluewren Gold PPO,Bluewren,GA,Gold,PPO,533.05,1.5,1300,7300,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0095,Bluewren Platinum PPO,Bluewren,GA,Platinum,PPO,632.83,1.2,0,3250,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0096,Bluewren Platinum HMO,Bluewren,GA,Platinum,HMO,524.25,1.0,150,3100,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0097,Harborleaf Bronze PPO,Harborleaf,GA,Bronze,PPO,276.3,1.1,7250,8700,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0098,Harborleaf Bronze HMO,Harborleaf,GA,Bronze,HMO,238.93,1.2,9150,9550,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0099,Harborleaf Silver HMO,Harborleaf,GA,Silver,HMO,325.69,1.5,5500,8500,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0100,Harborleaf Silver PPO,Harborleaf,GA,Silver,PPO,350.38,1.0,4200,9100,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0101,Harborleaf Gold EPO,Harborleaf,GA,Gold,EPO,379.18,1.2,1850,8500,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0102,Harborleaf Gold PPO,Harborleaf,GA,Gold,PPO,416.31,1.1,1100,7050,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0103,Harborleaf Platinum HMO,Harborleaf,GA,Platinum,HMO,477.28,1.0,200,4100,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0104,Harborleaf Platinum PPO,Harborleaf,GA,Platinum,PPO,552.06,1.5,300,4000,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0105,Cedarline Bronze EPO,Cedarline,GA,Bronze,EPO,263.73,1.5,7100,8600,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0106,Cedarline Bronze HMO,Cedarline,GA,Bronze,HMO,255.54,1.2,7900,8500,True,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0107,Cedarline Silver PPO,Cedarline,GA,Silver,PPO,423.41,1.0,5750,8250,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0108,Cedarline Silver EPO,Cedarline,GA,Silver,EPO,341.02,1.2,5700,9150,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0109,Cedarline Gold PPO,Cedarline,GA,Gold,PPO,479.76,1.2,2150,7650,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0110,Cedarline Gold HMO,Cedarline,GA,Gold,HMO,403.11,1.1,1050,8550,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0111,Cedarline Platinum PPO,Cedarline,GA,Platinum,PPO,600.18,1.1,50,3200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0112,Cedarline Platinum EPO,Cedarline,GA,Platinum,EPO,558.04,1.1,200,4400,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0113,Juniper Care Bronze PPO,Juniper Care,GA,Bronze,PPO,300.74,1.5,7250,8950,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0114,Juniper Care Bronze EPO,Juniper Care,GA,Bronze,EPO,269.26,1.5,9150,9500,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0115,Juniper Care Silver PPO,Juniper Care,GA,Silver,PPO,429.35,1.1,4350,9150,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0116,Juniper Care Silver EPO,Juniper Care,GA,Silver,EPO,363.55,1.2,5450,8800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0117,Juniper Care Gold PPO,Juniper Care,GA,Gold,PPO,484.53,1.1,1050,6400,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0118,Juniper Care Gold HMO,Juniper Care,GA,Gold,HMO,417.19,1.2,1850,7300,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0119,Juniper Care Platinum HMO,Juniper Care,GA,Platinum,HMO,506.86,1.5,250,2600,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0120,Juniper Care Platinum PPO,Juniper Care,GA,Platinum,PPO,630.71,1.5,50,3750,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0121,Fernway Mutual Bronze EPO,Fernway Mutual,IL,Bronze,EPO,270.55,1.0,6800,9200,True,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0122,Fernway Mutual Bronze HMO,Fernway Mutual,IL,Bronze,HMO,238.7,1.1,8750,9200,True,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0123,Fernway Mutual Silver PPO,Fernway Mutual,IL,Silver,PPO,389.22,1.0,5800,8550,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0124,Fernway Mutual Silver HMO,Fernway Mutual,IL,Silver,HMO,317.48,1.0,5000,7850,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0125,Fernway Mutual Gold PPO,Fernway Mutual,IL,Gold,PPO,457.21,1.0,1750,7600,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0126,Fernway Mutual Gold HMO,Fernway Mutual,IL,Gold,HMO,385.42,1.2,1950,7250,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0127,Fernway Mutual Platinum HMO,Fernway Mutual,IL,Platinum,HMO,492.77,1.1,100,2950,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0128,Fernway Mutual Platinum EPO,Fernway Mutual,IL,Platinum,EPO,541.19,1.5,350,4100,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0129,Marlow Health Bronze PPO,Marlow Health,IL,Bronze,PPO,329.85,1.2,8700,8600,True,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0130,Marlow Health Bronze EPO,Marlow Health,IL,Bronze,EPO,273.88,1.2,8450,9650,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0131,Marlow Health Silver PPO,Marlow Health,IL,Silver,PPO,406.08,1.5,3850,8850,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0132,Marlow Health Silver EPO,Marlow Health,IL,Silver,EPO,359.19,1.2,4150,7800,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0133,Marlow Health Gold EPO,Marlow Health,IL,Gold,EPO,442.53,1.5,900,8250,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0134,Marlow Health Gold HMO,Marlow Health,IL,Gold,HMO,406.39,1.2,850,7150,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0135,Marlow Health Platinum EPO,Marlow Health,IL,Platinum,EPO,579.27,1.0,100,4150,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0136,Marlow Health Platinum PPO,Marlow Health,IL,Platinum,PPO,609.61,1.5,250,3250,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0137,Juniper Care Bronze EPO,Juniper Care,IL,Bronze,EPO,263.47,1.2,8950,9200,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0138,Juniper Care Bronze PPO,Juniper Care,IL,Bronze,PPO,296.06,1.5,6750,9550,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0139,Juniper Care Silver EPO,Juniper Care,IL,Silver,EPO,358.43,1.2,3950,9250,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0140,Juniper Care Silver HMO,Juniper Care,IL,Silver,HMO,312.65,1.5,5700,8950,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0141,Juniper Care Gold PPO,Juniper Care,IL,Gold,PPO,483.1,1.2,2100,7450,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0142,Juniper Care Gold EPO,Juniper Care,IL,Gold,EPO,426.96,1.5,1900,7300,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0143,Juniper Care Platinum PPO,Juniper Care,IL,Platinum,PPO,653.02,1.5,150,4100,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0144,Juniper Care Platinum HMO,Juniper Care,IL,Platinum,HMO,515.51,1.2,150,3700,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0145,Bluewren Bronze HMO,Bluewren,IL,Bronze,HMO,239.34,1.5,7450,9050,True,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0146,Bluewren Bronze EPO,Bluewren,IL,Bronze,EPO,259.04,1.2,7150,8750,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0147,Bluewren Silver HMO,Bluewren,IL,Silver,HMO,300.18,1.1,4800,7850,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0148,Bluewren Silver EPO,Bluewren,IL,Silver,EPO,348.31,1.1,4100,8800,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0149,Bluewren Gold EPO,Bluewren,IL,Gold,EPO,399.34,1.0,1200,8250,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0150,Bluewren Gold PPO,Bluewren,IL,Gold,PPO,432.09,1.1,2100,7500,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0151,Bluewren Platinum EPO,Bluewren,IL,Platinum,EPO,469.77,1.5,400,3950,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0152,Bluewren Platinum HMO,Bluewren,IL,Platinum,HMO,482.97,1.2,200,2800,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0153,Alder Health Bronze EPO,Alder Health,IL,Bronze,EPO,250.32,1.1,6550,9550,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0154,Alder Health Bronze PPO,Alder Health,IL,Bronze,PPO,285.08,1.2,6750,9000,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0155,Alder Health Silver EPO,Alder Health,IL,Silver,EPO,321.72,1.5,5250,8000,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0156,Alder Health Silver HMO,Alder Health,IL,Silver,HMO,318.06,1.5,5300,8150,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0157,Alder Health Gold PPO,Alder Health,IL,Gold,PPO,445.64,1.5,1150,7250,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0158,Alder Health Gold HMO,Alder Health,IL,Gold,HMO,369.97,1.1,950,6900,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0159,Alder Health Platinum PPO,Alder Health,IL,Platinum,PPO,590.21,1.5,100,2800,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0160,Alder Health Platinum HMO,Alder Health,IL,Platinum,HMO,500.39,1.1,0,3100,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0161,Marlow Health Bronze EPO,Marlow Health,MI,Bronze,EPO,243.14,1.2,7400,9250,True,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0162,Marlow Health Bronze PPO,Marlow Health,MI,Bronze,PPO,265.28,1.0,8200,9600,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0163,Marlow Health Silver HMO,Marlow Health,MI,Silver,HMO,283.05,1.1,4200,8200,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0164,Marlow Health Silver PPO,Marlow Health,MI,Silver,PPO,350.57,1.5,5050,8550,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0165,Marlow Health Gold HMO,Marlow Health,MI,Gold,HMO,362.12,1.1,1700,7700,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0166,Marlow Health Gold PPO,Marlow Health,MI,Gold,PPO,429.25,1.2,900,7750,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0167,Marlow Health Platinum EPO,Marlow Health,MI,Platinum,EPO,474.41,1.0,350,3800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0168,Marlow Health Platinum PPO,Marlow Health,MI,Platinum,PPO,570.11,1.2,350,3250,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0169,Cedarline Bronze HMO,Cedarline,MI,Bronze,HMO,225.74,1.0,8200,9050,True,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0170,Cedarline Bronze PPO,Cedarline,MI,Bronze,PPO,289.15,1.1,6850,9400,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0171,Cedarline Silver HMO,Cedarline,MI,Silver,HMO,289.04,1.1,5350,8150,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0172,Cedarline Silver PPO,Cedarline,MI,Silver,PPO,363.39,1.1,4200,8250,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0173,Cedarline Gold EPO,Cedarline,MI,Gold,EPO,362.68,1.5,2100,7500,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0174,Cedarline Gold PPO,Cedarline,MI,Gold,PPO,433.79,1.2,1800,8500,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0175,Cedarline Platinum PPO,Cedarline,MI,Platinum,PPO,554.01,1.2,450,3700,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0176,Cedarline Platinum EPO,Cedarline,MI,Platinum,EPO,487.62,1.1,150,4200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0177,Alder Health Bronze EPO,Alder Health,MI,Bronze,EPO,240.26,1.5,8950,8900,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0178,Alder Health Bronze PPO,Alder Health,MI,Bronze,PPO,271.09,1.5,6750,9150,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0179,Alder Health Silver EPO,Alder Health,MI,Silver,EPO,323.33,1.2,4400,8450,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0180,Alder Health Silver HMO,Alder Health,MI,Silver,HMO,319.32,1.2,3900,8350,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0181,Alder Health Gold HMO,Alder Health,MI,Gold,HMO,359.88,1.2,950,6300,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0182,Alder Health Gold EPO,Alder Health,MI,Gold,EPO,413.81,1.1,1350,7600,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0183,Alder Health Platinum PPO,Alder Health,MI,Platinum,PPO,577.16,1.5,100,3000,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0184,Alder Health Platinum EPO,Alder Health,MI,Platinum,EPO,467.16,1.2,400,3650,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0185,Harborleaf Bronze HMO,Harborleaf,MI,Bronze,HMO,213.3,1.0,9150,8500,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0186,Harborleaf Bronze EPO,Harborleaf,MI,Bronze,EPO,234.1,1.5,7300,9100,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0187,Harborleaf Silver PPO,Harborleaf,MI,Silver,PPO,321.41,1.2,5750,9100,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0188,Harborleaf Silver HMO,Harborleaf,MI,Silver,HMO,296.14,1.2,5500,8050,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0189,Harborleaf Gold PPO,Harborleaf,MI,Gold,PPO,405.66,1.1,1500,6700,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0190,Harborleaf Gold HMO,Harborleaf,MI,Gold,HMO,348.36,1.0,1950,8000,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0191,Harborleaf Platinum HMO,Harborleaf,MI,Platinum,HMO,424.39,1.5,100,4100,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0192,Harborleaf Platinum EPO,Harborleaf,MI,Platinum,EPO,462.95,1.2,350,3650,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0193,Juniper Care Bronze HMO,Juniper Care,MI,Bronze,HMO,201.17,1.1,7050,9350,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0194,Juniper Care Bronze PPO,Juniper Care,MI,Bronze,PPO,286.86,1.0,6600,9650,True,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0195,Juniper Care Silver EPO,Juniper Care,MI,Silver,EPO,303.18,1.0,3950,9200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0196,Juniper Care Silver PPO,Juniper Care,MI,Silver,PPO,326.93,1.2,4050,8550,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0197,Juniper Care Gold PPO,Juniper Care,MI,Gold,PPO,402.14,1.1,1950,6950,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0198,Juniper Care Gold EPO,Juniper Care,MI,Gold,EPO,371.72,1.2,1300,7250,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0199,Juniper Care Platinum HMO,Juniper Care,MI,Platinum,HMO,430.82,1.1,50,3250,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0200,Juniper Care Platinum EPO,Juniper Care,MI,Platinum,EPO,486.07,1.2,300,4150,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0201,Alder Health Bronze PPO,Alder Health,NC,Bronze,PPO,314.63,1.1,7400,8800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0202,Alder Health Bronze EPO,Alder Health,NC,Bronze,EPO,298.44,1.5,6750,9050,True,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0203,Alder Health Silver EPO,Alder Health,NC,Silver,EPO,364.5,1.1,4400,8150,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0204,Alder Health Silver HMO,Alder Health,NC,Silver,HMO,350.22,1.0,4500,8100,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0205,Alder Health Gold HMO,Alder Health,NC,Gold,HMO,398.1,1.0,1350,6300,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0206,Alder Health Gold PPO,Alder Health,NC,Gold,PPO,494.74,1.0,2150,7150,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0207,Alder Health Platinum PPO,Alder Health,NC,Platinum,PPO,638.02,1.5,400,4350,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0208,Alder Health Platinum HMO,Alder Health,NC,Platinum,HMO,523.33,1.0,400,3250,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0209,Bluewren Bronze HMO,Bluewren,NC,Bronze,HMO,253.86,1.0,8050,9000,True,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0210,Bluewren Bronze EPO,Bluewren,NC,Bronze,EPO,248.8,1.2,7550,9550,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0211,Bluewren Silver HMO,Bluewren,NC,Silver,HMO,317.79,1.1,4300,9350,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0212,Bluewren Silver PPO,Bluewren,NC,Silver,PPO,421.24,1.1,5900,8400,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0213,Bluewren Gold EPO,Bluewren,NC,Gold,EPO,412.34,1.2,2150,8400,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0214,Bluewren Gold HMO,Bluewren,NC,Gold,HMO,410.86,1.2,2100,8200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0215,Bluewren Platinum HMO,Bluewren,NC,Platinum,HMO,547.78,1.5,250,2650,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0216,Bluewren Platinum PPO,Bluewren,NC,Platinum,PPO,620.67,1.0,200,2500,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0217,Tidewell Bronze EPO,Tidewell,NC,Bronze,EPO,267.95,1.5,8300,8700,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0218,Tidewell Bronze HMO,Tidewell,NC,Bronze,HMO,256.96,1.0,9100,9600,True,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0219,Tidewell Silver EPO,Tidewell,NC,Silver,EPO,361.69,1.2,4700,8150,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0220,Tidewell Silver PPO,Tidewell,NC,Silver,PPO,410.4,1.2,5800,8350,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0221,Tidewell Gold EPO,Tidewell,NC,Gold,EPO,428.55,1.0,1750,6750,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0222,Tidewell Gold HMO,Tidewell,NC,Gold,HMO,407.5,1.2,1400,7100,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0223,Tidewell Platinum EPO,Tidewell,NC,Platinum,EPO,547.38,1.2,200,4400,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0224,Tidewell Platinum PPO,Tidewell,NC,Platinum,PPO,647.0,1.2,200,3150,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0225,Marlow Health Bronze PPO,Marlow Health,NC,Bronze,PPO,281.56,1.1,8050,9400,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0226,Marlow Health Bronze EPO,Marlow Health,NC,Bronze,EPO,248.87,1.1,6550,8750,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0227,Marlow Health Silver EPO,Marlow Health,NC,Silver,EPO,345.67,1.2,5750,8400,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0228,Marlow Health Silver PPO,Marlow Health,NC,Silver,PPO,368.62,1.0,3500,9100,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0229,Marlow Health Gold EPO,Marlow Health,NC,Gold,EPO,387.28,1.2,1900,7150,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0230,Marlow Health Gold HMO,Marlow Health,NC,Gold,HMO,390.32,1.5,1050,7300,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0231,Marlow Health Platinum PPO,Marlow Health,NC,Platinum,PPO,540.47,1.0,450,3700,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0232,Marlow Health Platinum HMO,Marlow Health,NC,Platinum,HMO,481.15,1.5,150,3550,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0233,Juniper Care Bronze PPO,Juniper Care,NC,Bronze,PPO,300.49,1.2,7250,9000,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0234,Juniper Care Bronze HMO,Juniper Care,NC,Bronze,HMO,272.74,1.2,7700,8750,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0235,Juniper Care Silver HMO,Juniper Care,NC,Silver,HMO,349.98,1.1,4750,8850,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0236,Juniper Care Silver EPO,Juniper Care,NC,Silver,EPO,367.93,1.5,5800,7900,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0237,Juniper Care Gold PPO,Juniper Care,NC,Gold,PPO,479.49,1.2,1900,6500,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0238,Juniper Care Gold HMO,Juniper Care,NC,Gold,HMO,380.21,1.2,2100,6300,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0239,Juniper Care Platinum EPO,Juniper Care,NC,Platinum,EPO,545.42,1.1,350,2700,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0240,Juniper Care Platinum HMO,Juniper Care,NC,Platinum,HMO,534.05,1.2,50,3800,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0241,Tidewell Bronze EPO,Tidewell,NY,Bronze,EPO,322.01,1.1,9150,8600,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0242,Tidewell Bronze HMO,Tidewell,NY,Bronze,HMO,298.94,1.1,7100,8800,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0243,Tidewell Silver PPO,Tidewell,NY,Silver,PPO,479.69,1.1,5500,9100,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0244,Tidewell Silver EPO,Tidewell,NY,Silver,EPO,447.56,1.1,5050,8100,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0245,Tidewell Gold EPO,Tidewell,NY,Gold,EPO,533.24,1.5,2100,7800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0246,Tidewell Gold PPO,Tidewell,NY,Gold,PPO,586.35,1.1,850,7900,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0247,Tidewell Platinum HMO,Tidewell,NY,Platinum,HMO,651.62,1.0,150,3750,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0248,Tidewell Platinum EPO,Tidewell,NY,Platinum,EPO,712.27,1.0,450,4100,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0249,Bluewren Bronze EPO,Bluewren,NY,Bronze,EPO,383.24,1.0,8400,9650,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0250,Bluewren Bronze HMO,Bluewren,NY,Bronze,HMO,363.63,1.0,7150,8900,True,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0251,Bluewren Silver PPO,Bluewren,NY,Silver,PPO,543.91,1.0,3750,9100,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0252,Bluewren Silver EPO,Bluewren,NY,Silver,EPO,489.2,1.1,4400,8050,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0253,Bluewren Gold PPO,Bluewren,NY,Gold,PPO,685.18,1.0,1200,6450,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0254,Bluewren Gold HMO,Bluewren,NY,Gold,HMO,595.77,1.1,2000,6950,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0255,Bluewren Platinum PPO,Bluewren,NY,Platinum,PPO,823.7,1.5,300,4450,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0256,Bluewren Platinum EPO,Bluewren,NY,Platinum,EPO,769.48,1.2,350,3200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0257,Juniper Care Bronze PPO,Juniper Care,NY,Bronze,PPO,423.92,1.1,8000,9550,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0258,Juniper Care Bronze HMO,Juniper Care,NY,Bronze,HMO,373.66,1.2,6650,9650,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0259,Juniper Care Silver PPO,Juniper Care,NY,Silver,PPO,575.21,1.1,5050,9300,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0260,Juniper Care Silver HMO,Juniper Care,NY,Silver,HMO,463.22,1.0,3900,8150,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0261,Juniper Care Gold HMO,Juniper Care,NY,Gold,HMO,540.52,1.2,1050,7900,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0262,Juniper Care Gold EPO,Juniper Care,NY,Gold,EPO,588.53,1.0,1200,7750,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0263,Juniper Care Platinum PPO,Juniper Care,NY,Platinum,PPO,854.44,1.0,0,3350,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0264,Juniper Care Platinum EPO,Juniper Care,NY,Platinum,EPO,752.52,1.2,350,3650,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0265,Harborleaf Bronze PPO,Harborleaf,NY,Bronze,PPO,345.49,1.5,6600,8750,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0266,Harborleaf Bronze HMO,Harborleaf,NY,Bronze,HMO,299.31,1.0,7400,9500,True,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0267,Harborleaf Silver HMO,Harborleaf,NY,Silver,HMO,386.01,1.1,5300,8900,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0268,Harborleaf Silver PPO,Harborleaf,NY,Silver,PPO,469.81,1.0,4100,9350,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0269,Harborleaf Gold EPO,Harborleaf,NY,Gold,EPO,491.78,1.0,1050,7000,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0270,Harborleaf Gold HMO,Harborleaf,NY,Gold,HMO,466.06,1.1,1550,8050,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0271,Harborleaf Platinum HMO,Harborleaf,NY,Platinum,HMO,625.94,1.1,450,2900,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0272,Harborleaf Platinum EPO,Harborleaf,NY,Platinum,EPO,656.87,1.5,300,3350,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0273,Fernway Mutual Bronze EPO,Fernway Mutual,NY,Bronze,EPO,386.11,1.2,6600,9700,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0274,Fernway Mutual Bronze PPO,Fernway Mutual,NY,Bronze,PPO,416.23,1.5,6800,9550,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0275,Fernway Mutual Silver HMO,Fernway Mutual,NY,Silver,HMO,435.01,1.1,3600,9100,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0276,Fernway Mutual Silver PPO,Fernway Mutual,NY,Silver,PPO,527.6,1.1,4750,8850,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0277,Fernway Mutual Gold EPO,Fernway Mutual,NY,Gold,EPO,576.42,1.5,1100,8000,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0278,Fernway Mutual Gold PPO,Fernway Mutual,NY,Gold,PPO,630.31,1.2,1250,8050,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0279,Fernway Mutual Platinum PPO,Fernway Mutual,NY,Platinum,PPO,821.18,1.2,150,3750,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0280,Fernway Mutual Platinum HMO,Fernway Mutual,NY,Platinum,HMO,691.67,1.2,200,3700,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0281,Fernway Mutual Bronze PPO,Fernway Mutual,OH,Bronze,PPO,272.12,1.1,9050,8500,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0282,Fernway Mutual Bronze HMO,Fernway Mutual,OH,Bronze,HMO,239.93,1.1,6600,9100,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0283,Fernway Mutual Silver PPO,Fernway Mutual,OH,Silver,PPO,353.2,1.2,5650,8150,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0284,Fernway Mutual Silver HMO,Fernway Mutual,OH,Silver,HMO,312.74,1.2,4500,9000,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0285,Fernway Mutual Gold HMO,Fernway Mutual,OH,Gold,HMO,369.08,1.0,1300,7900,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0286,Fernway Mutual Gold EPO,Fernway Mutual,OH,Gold,EPO,394.03,1.1,1050,6000,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0287,Fernway Mutual Platinum EPO,Fernway Mutual,OH,Platinum,EPO,500.29,1.1,450,2800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0288,Fernway Mutual Platinum PPO,Fernway Mutual,OH,Platinum,PPO,582.58,1.5,100,2900,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0289,Harborleaf Bronze PPO,Harborleaf,OH,Bronze,PPO,293.72,1.0,7900,9650,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0290,Harborleaf Bronze HMO,Harborleaf,OH,Bronze,HMO,238.82,1.1,8200,9100,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0291,Harborleaf Silver PPO,Harborleaf,OH,Silver,PPO,373.9,1.5,4150,8450,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0292,Harborleaf Silver EPO,Harborleaf,OH,Silver,EPO,335.52,1.0,5850,8850,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0293,Harborleaf Gold EPO,Harborleaf,OH,Gold,EPO,420.46,1.0,1400,7750,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0294,Harborleaf Gold PPO,Harborleaf,OH,Gold,PPO,454.47,1.0,1200,6850,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0295,Harborleaf Platinum EPO,Harborleaf,OH,Platinum,EPO,520.61,1.1,300,3700,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0296,Harborleaf Platinum HMO,Harborleaf,OH,Platinum,HMO,477.93,1.2,0,3300,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0297,Cedarline Bronze HMO,Cedarline,OH,Bronze,HMO,247.5,1.2,6600,9550,True,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0298,Cedarline Bronze EPO,Cedarline,OH,Bronze,EPO,241.64,1.5,7900,9350,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0299,Cedarline Silver HMO,Cedarline,OH,Silver,HMO,301.79,1.1,4700,8650,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0300,Cedarline Silver EPO,Cedarline,OH,Silver,EPO,345.89,1.1,3850,7950,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0301,Cedarline Gold EPO,Cedarline,OH,Gold,EPO,396.03,1.1,1100,7450,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0302,Cedarline Gold HMO,Cedarline,OH,Gold,HMO,384.94,1.1,1650,6500,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0303,Cedarline Platinum PPO,Cedarline,OH,Platinum,PPO,593.56,1.5,250,2800,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0304,Cedarline Platinum HMO,Cedarline,OH,Platinum,HMO,454.11,1.5,350,3050,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0305,Tidewell Bronze EPO,Tidewell,OH,Bronze,EPO,240.25,1.5,8400,9700,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0306,Tidewell Bronze PPO,Tidewell,OH,Bronze,PPO,280.41,1.0,7300,9800,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0307,Tidewell Silver HMO,Tidewell,OH,Silver,HMO,299.54,1.0,4300,8800,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0308,Tidewell Silver EPO,Tidewell,OH,Silver,EPO,315.65,1.2,5150,8950,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0309,Tidewell Gold PPO,Tidewell,OH,Gold,PPO,434.06,1.1,2150,7150,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0310,Tidewell Gold EPO,Tidewell,OH,Gold,EPO,385.68,1.0,800,8500,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0311,Tidewell Platinum PPO,Tidewell,OH,Platinum,PPO,574.23,1.0,0,4300,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0312,Tidewell Platinum HMO,Tidewell,OH,Platinum,HMO,483.64,1.2,250,3700,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0313,Marlow Health Bronze PPO,Marlow Health,OH,Bronze,PPO,256.65,1.5,8100,9750,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0314,Marlow Health Bronze HMO,Marlow Health,OH,Bronze,HMO,226.1,1.0,8450,8750,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0315,Marlow Health Silver PPO,Marlow Health,OH,Silver,PPO,316.45,1.2,3600,7950,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0316,Marlow Health Silver EPO,Marlow Health,OH,Silver,EPO,281.67,1.1,4850,8800,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0317,Marlow Health Gold HMO,Marlow Health,OH,Gold,HMO,344.85,1.5,2000,7200,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0318,Marlow Health Gold EPO,Marlow Health,OH,Gold,EPO,368.72,1.2,1400,6400,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0319,Marlow Health Platinum PPO,Marlow Health,OH,Platinum,PPO,533.0,1.2,450,3550,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0320,Marlow Health Platinum HMO,Marlow Health,OH,Platinum,HMO,429.99,1.0,400,4000,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0321,Harborleaf Bronze EPO,Harborleaf,PA,Bronze,EPO,270.61,1.2,8450,9450,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0322,Harborleaf Bronze PPO,Harborleaf,PA,Bronze,PPO,308.22,1.0,7950,8900,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0323,Harborleaf Silver PPO,Harborleaf,PA,Silver,PPO,419.67,1.1,4950,9300,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0324,Harborleaf Silver HMO,Harborleaf,PA,Silver,HMO,358.63,1.2,4400,8100,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0325,Harborleaf Gold EPO,Harborleaf,PA,Gold,EPO,422.94,1.2,2150,7400,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0326,Harborleaf Gold PPO,Harborleaf,PA,Gold,PPO,490.96,1.0,1200,6150,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0327,Harborleaf Platinum HMO,Harborleaf,PA,Platinum,HMO,518.43,1.5,350,3500,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0328,Harborleaf Platinum EPO,Harborleaf,PA,Platinum,EPO,552.35,1.0,50,3200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0329,Tidewell Bronze HMO,Tidewell,PA,Bronze,HMO,247.84,1.2,7250,9100,True,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0330,Tidewell Bronze EPO,Tidewell,PA,Bronze,EPO,250.97,1.0,8350,9350,True,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0331,Tidewell Silver HMO,Tidewell,PA,Silver,HMO,326.24,1.0,4300,8400,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0332,Tidewell Silver EPO,Tidewell,PA,Silver,EPO,314.53,1.0,3550,8800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0333,Tidewell Gold PPO,Tidewell,PA,Gold,PPO,450.22,1.5,2100,6800,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0334,Tidewell Gold EPO,Tidewell,PA,Gold,EPO,394.02,1.0,1850,8000,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0335,Tidewell Platinum PPO,Tidewell,PA,Platinum,PPO,558.73,1.5,450,3550,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0336,Tidewell Platinum EPO,Tidewell,PA,Platinum,EPO,535.86,1.0,0,2650,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0337,Alder Health Bronze EPO,Alder Health,PA,Bronze,EPO,278.59,1.0,6850,8750,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0338,Alder Health Bronze HMO,Alder Health,PA,Bronze,HMO,251.71,1.0,7950,9050,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0339,Alder Health Silver EPO,Alder Health,PA,Silver,EPO,343.05,1.1,3800,8200,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0340,Alder Health Silver PPO,Alder Health,PA,Silver,PPO,399.73,1.5,5900,8150,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0341,Alder Health Gold PPO,Alder Health,PA,Gold,PPO,515.13,1.2,1750,7200,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0342,Alder Health Gold HMO,Alder Health,PA,Gold,HMO,424.14,1.0,1350,6900,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0343,Alder Health Platinum HMO,Alder Health,PA,Platinum,HMO,531.49,1.1,0,4300,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0344,Alder Health Platinum EPO,Alder Health,PA,Platinum,EPO,590.46,1.5,100,3850,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0345,Marlow Health Bronze EPO,Marlow Health,PA,Bronze,EPO,251.2,1.1,8400,9450,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0346,Marlow Health Bronze HMO,Marlow Health,PA,Bronze,HMO,252.24,1.5,8600,8700,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0347,Marlow Health Silver HMO,Marlow Health,PA,Silver,HMO,316.17,1.1,4300,8200,False,False,True,True,True,True,True,True,True,True,True,True
+SAMPLE-0348,Marlow Health Silver PPO,Marlow Health,PA,Silver,PPO,384.38,1.1,4450,9350,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0349,Marlow Health Gold EPO,Marlow Health,PA,Gold,EPO,411.24,1.1,1850,7550,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0350,Marlow Health Gold HMO,Marlow Health,PA,Gold,HMO,376.57,1.5,2100,6800,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0351,Marlow Health Platinum HMO,Marlow Health,PA,Platinum,HMO,491.77,1.5,350,4100,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0352,Marlow Health Platinum PPO,Marlow Health,PA,Platinum,PPO,621.79,1.1,350,2550,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0353,Bluewren Bronze PPO,Bluewren,PA,Bronze,PPO,287.4,1.2,8800,8950,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0354,Bluewren Bronze HMO,Bluewren,PA,Bronze,HMO,240.71,1.0,7700,8850,True,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0355,Bluewren Silver PPO,Bluewren,PA,Silver,PPO,368.37,1.1,5350,8600,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0356,Bluewren Silver HMO,Bluewren,PA,Silver,HMO,306.16,1.0,3850,9000,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0357,Bluewren Gold EPO,Bluewren,PA,Gold,EPO,419.84,1.0,1850,7250,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0358,Bluewren Gold HMO,Bluewren,PA,Gold,HMO,372.12,1.5,1550,6400,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0359,Bluewren Platinum EPO,Bluewren,PA,Platinum,EPO,508.62,1.1,150,3900,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0360,Bluewren Platinum HMO,Bluewren,PA,Platinum,HMO,495.01,1.0,0,3500,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0361,Fernway Mutual Bronze PPO,Fernway Mutual,TX,Bronze,PPO,287.99,1.2,8400,8600,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0362,Fernway Mutual Bronze HMO,Fernway Mutual,TX,Bronze,HMO,248.0,1.5,8950,9750,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0363,Fernway Mutual Silver HMO,Fernway Mutual,TX,Silver,HMO,309.39,1.2,4500,8250,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0364,Fernway Mutual Silver EPO,Fernway Mutual,TX,Silver,EPO,345.32,1.0,4950,7850,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0365,Fernway Mutual Gold EPO,Fernway Mutual,TX,Gold,EPO,403.85,1.1,2000,7900,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0366,Fernway Mutual Gold HMO,Fernway Mutual,TX,Gold,HMO,386.11,1.5,1300,8250,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0367,Fernway Mutual Platinum PPO,Fernway Mutual,TX,Platinum,PPO,604.71,1.0,50,3850,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0368,Fernway Mutual Platinum EPO,Fernway Mutual,TX,Platinum,EPO,515.09,1.1,300,3550,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0369,Tidewell Bronze EPO,Tidewell,TX,Bronze,EPO,243.86,1.2,8950,9600,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0370,Tidewell Bronze HMO,Tidewell,TX,Bronze,HMO,239.24,1.5,7700,8500,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0371,Tidewell Silver HMO,Tidewell,TX,Silver,HMO,291.72,1.2,5050,9250,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0372,Tidewell Silver PPO,Tidewell,TX,Silver,PPO,369.62,1.2,3700,8650,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0373,Tidewell Gold HMO,Tidewell,TX,Gold,HMO,357.19,1.5,2050,6850,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0374,Tidewell Gold EPO,Tidewell,TX,Gold,EPO,411.23,1.2,1850,6200,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0375,Tidewell Platinum PPO,Tidewell,TX,Platinum,PPO,545.92,1.0,150,3700,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0376,Tidewell Platinum HMO,Tidewell,TX,Platinum,HMO,477.35,1.1,450,2500,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0377,Cedarline Bronze PPO,Cedarline,TX,Bronze,PPO,255.43,1.1,8600,9200,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0378,Cedarline Bronze HMO,Cedarline,TX,Bronze,HMO,204.58,1.5,6700,9000,True,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0379,Cedarline Silver PPO,Cedarline,TX,Silver,PPO,342.64,1.2,5750,9100,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0380,Cedarline Silver HMO,Cedarline,TX,Silver,HMO,311.3,1.0,4200,8200,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0381,Cedarline Gold PPO,Cedarline,TX,Gold,PPO,436.19,1.0,1000,6950,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0382,Cedarline Gold HMO,Cedarline,TX,Gold,HMO,359.7,1.0,1750,6500,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0383,Cedarline Platinum EPO,Cedarline,TX,Platinum,EPO,513.27,1.2,350,4350,False,False,False,True,True,True,True,True,True,True,True,True
+SAMPLE-0384,Cedarline Platinum PPO,Cedarline,TX,Platinum,PPO,586.71,1.1,350,4150,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0385,Marlow Health Bronze HMO,Marlow Health,TX,Bronze,HMO,229.78,1.0,8550,9050,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0386,Marlow Health Bronze PPO,Marlow Health,TX,Bronze,PPO,275.94,1.2,8700,9800,True,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0387,Marlow Health Silver HMO,Marlow Health,TX,Silver,HMO,296.62,1.5,4500,7850,False,False,True,True,True,True,True,True,True,True,False,False
+SAMPLE-0388,Marlow Health Silver PPO,Marlow Health,TX,Silver,PPO,376.99,1.1,5400,8200,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0389,Marlow Health Gold PPO,Marlow Health,TX,Gold,PPO,437.05,1.0,1400,7800,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0390,Marlow Health Gold EPO,Marlow Health,TX,Gold,EPO,392.83,1.2,800,6250,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0391,Marlow Health Platinum HMO,Marlow Health,TX,Platinum,HMO,484.06,1.0,0,4150,False,False,True,True,True,True,True,True,True,True,False,True
+SAMPLE-0392,Marlow Health Platinum PPO,Marlow Health,TX,Platinum,PPO,576.91,1.2,50,4450,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0393,Alder Health Bronze HMO,Alder Health,TX,Bronze,HMO,236.75,1.0,8350,9550,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0394,Alder Health Bronze PPO,Alder Health,TX,Bronze,PPO,296.11,1.5,7350,9200,False,False,False,True,True,True,True,True,True,True,True,False
+SAMPLE-0395,Alder Health Silver EPO,Alder Health,TX,Silver,EPO,349.5,1.1,3750,8400,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0396,Alder Health Silver PPO,Alder Health,TX,Silver,PPO,380.74,1.0,5400,7950,False,False,False,True,True,True,True,True,True,True,False,True
+SAMPLE-0397,Alder Health Gold HMO,Alder Health,TX,Gold,HMO,356.13,1.5,900,6150,False,False,True,True,True,True,True,True,True,True,True,False
+SAMPLE-0398,Alder Health Gold PPO,Alder Health,TX,Gold,PPO,440.11,1.5,1800,8250,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0399,Alder Health Platinum PPO,Alder Health,TX,Platinum,PPO,542.26,1.0,300,3300,False,False,False,True,True,True,True,True,True,True,False,False
+SAMPLE-0400,Alder Health Platinum EPO,Alder Health,TX,Platinum,EPO,514.89,1.1,0,2900,False,False,False,True,True,True,True,True,True,True,False,False
