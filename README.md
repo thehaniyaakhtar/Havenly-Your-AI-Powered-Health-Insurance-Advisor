@@ -3,6 +3,12 @@
 Compares health insurance plans by what a whole year is likely to cost, not just the
 monthly price, and answers questions about them in plain language.
 
+**[Live demo](https://havenly-9jzwuwesaf5w4nca7a4khs.streamlit.app/)**
+
+**Built with:** Python, Streamlit, pandas, Plotly, Google Gemini
+
+![Plans ranked by estimated yearly cost, with premiums and deductibles](docs/screenshot.png)
+
 - **Find a plan:** enter who needs cover, how often you see a doctor and what must be
   covered. Plans are ranked, with the reasons shown.
 - **Compare** up to three plans side by side.
